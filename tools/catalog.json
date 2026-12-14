@@ -15,7 +15,7 @@
     "repo": "records",
     "group": "聴く",
     "title": "Bojigen Re;cords",
-    "description": "ボジ次元の音楽"
+    "description": "ぼ次元の音楽"
   },
   {
     "repo": "op-rec",
@@ -28,5 +28,17 @@
     "group": "ツール",
     "title": "Atlas",
     "description": "2Dゲーム用アトラス編集"
+  },
+  {
+    "repo": "army",
+    "group": "遊ぶ",
+    "title": "ARMY",
+    "description": "ブラウザゲーム"
+  },
+  {
+    "repo": "rush",
+    "group": "遊ぶ",
+    "title": "RUSH",
+    "description": "横スクロールアクション"
   }
 ]
