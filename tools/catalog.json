@@ -1,0 +1,32 @@
+[
+  {
+    "repo": "rush-quarter-play",
+    "group": "遊ぶ",
+    "title": "キレ次元ラッシュ",
+    "description": "3Dアクション"
+  },
+  {
+    "repo": "bojirogue",
+    "group": "遊ぶ",
+    "title": "ぼじろーぐ",
+    "description": "ローグライク"
+  },
+  {
+    "repo": "records",
+    "group": "聴く",
+    "title": "Bojigen Re;cords",
+    "description": "ボジ次元の音楽"
+  },
+  {
+    "repo": "op-rec",
+    "group": "聴く",
+    "title": "OPPESE Re;cords",
+    "description": "オリジナル楽曲"
+  },
+  {
+    "repo": "atlas",
+    "group": "ツール",
+    "title": "Atlas",
+    "description": "2Dゲーム用アトラス編集"
+  }
+]
